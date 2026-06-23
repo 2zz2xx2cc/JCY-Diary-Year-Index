@@ -1,0 +1,9 @@
+{
+  "id": "diary-year-index",
+  "name": "Diary Year Index",
+  "version": "2.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "创建新日记时，自动在「日记/日记逻辑仓」中对应年份文件里插入引用条目（Memoria 格式）。侧边栏展示各年份每月日记数量 Sparkline 图表。",
+  "author": "ChongYang",
+  "isDesktopOnly": false
+}
